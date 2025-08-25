@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  padding: 0;
+}
+
+#sat {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background: #002b5c;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 16px;
+  z-index: 1000;
+}
+
+#login, #app {
+  max-width: 700px;
+  margin: 80px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #002b5c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #004080;
+}
+
+.korisnici-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.korisnik-card {
+  background: #002b5c;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+  position: relative;
+}
+
+.korisnik-card:hover {
+  transform: scale(1.03);
+}
+
+.korisnik-card h4 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+  padding-bottom: 5px;
+}
+
+.korisnik-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.korisnik-card button {
+  width: auto;
+  margin: 5px 5px 0 0;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.korisnik-card .vrijeme {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+}

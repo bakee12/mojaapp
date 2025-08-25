@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aplikacija za korisnike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SAT -->
+<div id="sat"></div>
+
+<!-- LOGIN -->
+<div id="login">
+  <h2>Prijava</h2>
+  <input type="text" id="username" placeholder="Korisničko ime">
+  <input type="password" id="password" placeholder="Lozinka">
+  <button onclick="login()">Prijavi se</button>
+  <p id="loginError" class="error"></p>
+</div>
+
+<!-- APLIKACIJA -->
+<div id="app" style="display:none;">
+  <h2>Unos korisnika</h2>
+  <div class="form">
+    <input type="text" id="imePrezime" placeholder="Ime i prezime">
+    <input type="date" id="datum">
+    <input type="text" id="grad" placeholder="Grad">
+    <input type="text" id="jmb" placeholder="JMB">
+    <input type="text" id="ao" placeholder="AO">
+    <input type="text" id="ijm" placeholder="IJM">
+    <input type="text" id="serijski" placeholder="Serijski broj">
+    <input type="text" id="kodRadnika" placeholder="Kod radnika">
+    <button onclick="dodajKorisnika()">Dodaj korisnika</button>
+  </div>
+
+  <h3>Lista korisnika</h3>
+  <div id="korisniciContainer" class="korisnici-grid"></div>
+</div>
+
+<script type="module" src="script.js"></script>
+<script>
+  // Fiksirani sat
+  function updateClock() {
+    const now = new Date();
+    document.getElementById("sat").innerText =
+      now.toLocaleTimeString("bs-BA", { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+  }
+  setInterval(updateClock, 1000);
+  updateClock();
+</script>
+</body>
+</html>
+<!-- partial -->
+  <script type="module" src="./script.js"></script>
+
+</body>
+</html>
